@@ -23,3 +23,6 @@ This is the web root. It is the root of the website; where the static files like
 ## startup.cs
 This replaces global.asax in ASP.Net core. A lot of configuration and startup code are loaded from this file.  Asp.net will look for `StartUp` class by convention. In side of this class, application is configured or the configuration sources are configured.  
 
+## web.config
+In previous version of ASP.NET this file was used for application configuration. However, ASP.NET does not use web.config for configuration. 
+Purpose of this file is to give instructions IIS on what to do when it receives an http request. Essentially it will tell IIS to hand of everything to http handler called ASP core.   
