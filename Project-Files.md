@@ -5,4 +5,21 @@ Fields:
 - projects: Tells ASP.NET Where to look for my code. Default is `src` and `test`.
 - sdk: Version of tools is the one VS uses 
  
+## project.json
+Stores configuration information. It is the heart of .Net application. 
+Fields:
+* Dependency section: 
+  * Libraries and framework that is managed by Nuget package manager.  
+  * Top level dependencies and nuget packages are listed here
+  * The packages can be viewed under references too.  
+* Framework section:
+  * Describes which .Net framework does my application uses. 
+  * Possible framworks: net46, net46, netcoreapp1.0
+
+
+## wwwroot
+This is the web root. It is the root of the website; where the static files like images JS, etc should be here. 
+
+## startup.cs
+This replaces global.asax in ASP.Net core. A lot of configuration and startup code are loaded from this file.  
 
