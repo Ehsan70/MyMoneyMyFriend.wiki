@@ -21,5 +21,5 @@ Fields:
 This is the web root. It is the root of the website; where the static files like images JS, etc should be here. 
 
 ## startup.cs
-This replaces global.asax in ASP.Net core. A lot of configuration and startup code are loaded from this file.  
+This replaces global.asax in ASP.Net core. A lot of configuration and startup code are loaded from this file.  Asp.net will look for `StartUp` class by convention. In side of this class, application is configured or the configuration sources are configured.  
 
