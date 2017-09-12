@@ -6,3 +6,10 @@ Although you can use middlewares to build web application, MVC gives of the feat
    - Register all of the services that MVC requires in the runtime. This is done inside of `ConfigureServices()` method in `StartUp.cs`
 3. Add the MVC Middleware 
    - Takes an HTTP request and tries to direct that request to C# class that we will write (a Controller).
+
+
+# Services
+## Dont know 
+Locating controllers for a given request. 
+
+
