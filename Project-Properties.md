@@ -12,4 +12,5 @@ When you create a new project, visual studio will add some properties to project
    - ASPNETCORE_ENVIRONMENT:
      - This environment variable is set to Development. This is used to determine the value of the flag IsDevelopment() in IHostingEnvironment.
      - So if its value is Development the IsDevelopment()  flag will be true. 
+     - In short, this is used to customize your pipeline based on your environment. 
 
