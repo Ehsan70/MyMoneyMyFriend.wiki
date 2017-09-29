@@ -17,7 +17,7 @@ Fields:
   * Possible framworks: net46, net46, netcoreapp1.0
 
 
-## wwwroot
+## /wwwroot/
 This is the web root. It is the root of the website; where the static files like images JS, etc should be here. 
 
 ## startup.cs
@@ -25,4 +25,13 @@ This replaces global.asax in ASP.Net core. A lot of configuration and startup co
 
 ## web.config
 In previous version of ASP.NET this file was used for application configuration. However, ASP.NET does not use web.config for configuration. 
-Purpose of this file is to give instructions IIS on what to do when it receives an http request. Essentially it will tell IIS to hand of everything to http handler called ASP core.   
+Purpose of this file is to give instructions IIS on what to do when it receives an http request. Essentially it will tell IIS to hand of everything to http handler called ASP core. 
+
+## /views/
+This will contain the `cshtml` files for each controller. For exmaple, the `Home` folder contains the `cshtml` files for the `home` controller.
+
+## /ViewModels/
+The are the models that are used in the Razor views (i.e. cshtmls)
+
+## /Services/
+This contains the interface and services that are used. These services have to be registered in the `StartUp.cs`
