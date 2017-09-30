@@ -70,3 +70,9 @@ Here is sample of `package.json` file:
 ```
 
 
+## tools section 
+Tools are dependencies that your application doesn't necessary need at runtime, but it's something that is required to build, configure or package the application.
+
+
+
+
