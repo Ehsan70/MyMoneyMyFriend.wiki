@@ -5,6 +5,7 @@
 - [[MVC - Model View Controller]]
 
 # Database
+- [[Entity Framework Migration]]
 
 # Visual Studio Project
 - [[Installing Packages in Visual Studio]]
