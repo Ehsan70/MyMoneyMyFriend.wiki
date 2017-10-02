@@ -30,6 +30,9 @@ Purpose of this file is to give instructions IIS on what to do when it receives 
 ## /views/
 This will contain the `cshtml` files for each controller. For exmaple, the `Home` folder contains the `cshtml` files for the `home` controller.
 
+### Shared 
+Views inside of this folder might be used by multiple controllers inside of an application. 
+
 ## /ViewModels/
 The are the models that are used in the Razor views (i.e. cshtmls)
 
