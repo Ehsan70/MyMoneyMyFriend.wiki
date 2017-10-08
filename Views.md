@@ -17,3 +17,22 @@ Like the ViewStart file, we can drop ViewImports.cshtml into a folder, and the V
 
 ![](https://www.tutorialspoint.com/asp.net_core/images/view_imports.jpg)
 
+# Partial Views:
+A partial view that renders just a part of view.
+Partial view is another razor file with `cshtml` extension.
+Usage:
+- when the view code is reused in application. 
+
+With the use of html helper called `Html.Partial` a name of a view and optional model object is passed to partial view to work with. Note that partial view relies on model data from parent view, it cannot get a model independently. If a different model is needed for the partial view, you have to look `View Components`. 
+
+# View Components: 
+
+View Component can be rendered using `Component.InvokeAsync("Ads")` anywhere on the page.
+View Components are separate objects so they can: 
+- instantiated and performed their own data access
+- build their own model objects 
+- render their own partial views.
+
+Unlike partial, view components doesn't rely on any parent view for any model data
+
+
