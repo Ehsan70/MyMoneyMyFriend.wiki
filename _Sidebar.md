@@ -5,8 +5,9 @@
 - [[MVC - Model View Controller]]
   - [[Views]]
 
-# Database
-- [[Entity Framework Migration]]
+# Frameworks
+- Database: [[Entity Framework Migration]]
+- [[Identity Framework]]
 
 # Visual Studio Project
 - [[Installing Packages in Visual Studio]]
