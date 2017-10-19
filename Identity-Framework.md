@@ -17,4 +17,4 @@ IdentityDb and UserStore work together to store user information and validate th
 It will sign in a user once the password is validated. With forms authentication signin and sign out is managing a cookie. When we tell the login manager sign in a specific user, signin manager issues a cookie to user’s browser and browser sends this cookie on every subsequent request.  
 
 ## Identity Middleware
-Reading the cookie and identifying the user happens in this class. 
+Reading the cookie and identifying the user happens in this class. Also it help to make sure the user doesn't see an empty page with 401 response.  
