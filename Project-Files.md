@@ -6,7 +6,7 @@ Fields:
 - sdk: Version of tools is the one VS uses 
  
 ## project.json
-This file manages our server side dependencies, framework like MVC framework.
+This file manages our server side dependencies, framework like MVC framework. The server side dependencies are listed under `References` node.
 Stores configuration information. It is the heart of .Net application. 
 Fields:
 * Dependency section: 
@@ -18,7 +18,7 @@ Fields:
   * Possible framworks: net46, net46, netcoreapp1.0
 
 ## package.json
-Manages our frond end dependencies. 
+Manages our frond end dependencies. The moment this file is saved, `Dependencies` node will pop up in solution explore. After Visual Studio restoration, it recognizes that we are using Npm.
 
 ## /wwwroot/
 This is the web root. It is the root of the website; where the static files like images JS, etc should be here. 
