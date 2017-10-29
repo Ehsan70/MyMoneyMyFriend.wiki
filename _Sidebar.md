@@ -11,5 +11,5 @@
 
 # Visual Studio Project
 - [[Installing Packages in Visual Studio]]
-- [[Project Files]]
+- [[Project Files and Folders]]
 - [[Project Properties]]
