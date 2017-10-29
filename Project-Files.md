@@ -8,7 +8,8 @@ Fields:
 ## project.json
 This file manages our server side dependencies, framework like MVC framework. The server side dependencies are listed under `References` node.
 Stores configuration information. It is the heart of .Net application. 
-Fields:
+
+#### Fields:
 * Dependency section: 
   * Libraries and framework that is managed by Nuget package manager.  
   * Top level dependencies and nuget packages are listed here
@@ -19,6 +20,16 @@ Fields:
 
 ## package.json
 Manages our frond end dependencies. The moment this file is saved, `Dependencies` node will pop up in solution explore. After Visual Studio restoration, it recognizes that we are using Npm.
+
+#### Fields:
+* devDependencies: 
+  * This is development time dependency. 
+  * This is used during the build.
+  * This is where you would place tools that you would to concatenate java script files together. 
+* Dependencies:
+  * Bootsrap is installed here
+  * By default npm saves everything under a folder called `node_modules`
+  * `node_modules` is hidden folder. This is not really part of the project. It's not something you check in into the source control. You only need to check in `package.json`
 
 ## /wwwroot/
 This is the web root. It is the root of the website; where the static files like images JS, etc should be here. 
