@@ -6,6 +6,7 @@ Fields:
 - sdk: Version of tools is the one VS uses 
  
 ## project.json
+This file manages our server side dependencies, framework like MVC framework.
 Stores configuration information. It is the heart of .Net application. 
 Fields:
 * Dependency section: 
@@ -16,6 +17,8 @@ Fields:
   * Describes which .Net framework does my application uses. 
   * Possible framworks: net46, net46, netcoreapp1.0
 
+## package.json
+Manages our frond end dependencies. 
 
 ## /wwwroot/
 This is the web root. It is the root of the website; where the static files like images JS, etc should be here. 
