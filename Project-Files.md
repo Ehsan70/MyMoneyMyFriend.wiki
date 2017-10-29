@@ -52,3 +52,9 @@ The are the models that are used in the Razor views (i.e. cshtmls)
 
 ## /Services/
 This contains the interface and services that are used. These services have to be registered in the `StartUp.cs`
+
+## /bin/
+This folder contains the build output. This folder is hidden.
+
+## /node_modules/
+The folder is hidden too. The dependencies that are listed in `package.json` are stored in this file. For example, Bootstap is installed here. 
