@@ -58,3 +58,6 @@ This folder contains the build output. This folder is hidden.
 
 ## /node_modules/
 The folder is hidden too. The dependencies that are listed in `package.json` are stored in this file. For example, Bootstap is installed here. 
+
+## Middleware
+This is a folder where costume middleware or costume extensions methods for IApplicationBuilder. For example `UseNodeModules`
